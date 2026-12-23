@@ -1,0 +1,55 @@
+body {
+  background-color: coral;
+  border: 4px solid #000000;
+  padding: 16px;
+}
+
+.head {
+  color: darkblue;
+}
+
+#bglime {
+  background-color: lime;
+}
+
+#bglime .red-word {
+  color: red;
+}
+
+p {
+  color: white;
+}
+
+#para {
+  color: green;
+}
+
+p .para-highlight {
+  color: black;
+  font-size: 28px;
+}
+
+.note {
+  color: black;
+  font-weight: bold;
+}
+
+/* Style "here" links without inline CSS or class/id on <a> */
+ul li:nth-child(1) a {
+  background-color: yellow;
+  color: black;
+}
+
+ul li:nth-child(2) a {
+  background-color: blue;
+  color: white;
+}
+
+/* Ordered list item colors */
+ol li:nth-child(2) {
+  color: blue;
+}
+
+ol li:nth-child(3) {
+  color: red;
+}
